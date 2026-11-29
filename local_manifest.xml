@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/oppo/CPH2083" name="tatsumaki-afk/android_device_oppo_CPH2083" remote="github" revision="main" />
+  <project path="vendor/oppo/CPH2083" name="tatsumaki-afk/proprietary_vendor_oppo_CPH2083" remote="github" revision="main" />
+  <project path="kernel/oppo/mt6765" name="tatsumaki-afk/android_kernel_oppo_mt6765" remote="github" revision="main" />
+</manifest>
