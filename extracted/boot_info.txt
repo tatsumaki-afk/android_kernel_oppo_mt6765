@@ -1,0 +1,18 @@
+boot magic: ANDROID!
+kernel_size: 10924349
+kernel load address: 0x40080000
+ramdisk size: 0
+ramdisk load address: 0x51b00000
+second bootloader size: 0
+second bootloader load address: 0x40f00000
+kernel tags load address: 0x47880000
+page size: 2048
+os version: 9.0.0
+os patch level: 2022-01
+boot image header version: 1
+product name: 
+command line args: bootopt=64S3,32N2,64N2 buildvariant=user
+additional command line args: 
+recovery dtbo size: 0
+recovery dtbo offset: 0x0000000000000000
+boot header size: 1648
